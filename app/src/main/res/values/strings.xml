@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Jogo do dado</string>
-    <string name="rolar">Rolar</string>
+    <string name="rolar">Roll</string>
+    <string name="reset">Reset</string>
 </resources>
